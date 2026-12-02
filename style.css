@@ -1,0 +1,416 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* NAVIGATION BAR */
+
+header {
+    background: #542b16;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #f5b335;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5b335;
+}
+
+
+/* HOMEPAGE */
+
+#home {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.55),
+            rgba(0,0,0,0.55)
+        ),
+        url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #b85d12;
+}
+
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #542b16;
+    margin-bottom: 20px;
+}
+
+.section-intro {
+    margin-bottom: 35px;
+    color: #666;
+}
+
+
+/* HISTORY */
+
+.history-container,
+.venue-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.history-container img,
+.venue-container img {
+    width: 50%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.history-text,
+.venue-text {
+    flex: 1;
+}
+
+.history-text h3,
+.venue-text h3 {
+    color: #b45f15;
+    margin-bottom: 15px;
+}
+
+.history-text p,
+.venue-text p {
+    margin-bottom: 15px;
+}
+
+
+/* ACTIVITIES */
+
+#activities {
+    background: #fff8ed;
+}
+
+.activity-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.activity-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.activity-card h3 {
+    color: #b45f15;
+    margin: 15px 0;
+}
+
+.activity-card p {
+    padding: 0 15px;
+}
+
+
+/* EVENT SCHEDULE */
+
+.schedule-section {
+    background: #f9f3e9;
+}
+
+.schedule-tabs {
+    margin: 30px 0;
+}
+
+.tab-btn {
+    background: #ddd;
+    color: #333;
+    border: none;
+    padding: 13px 30px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.tab-btn:hover {
+    background: #e8b36a;
+}
+
+.tab-btn.active {
+    background: #e67e22;
+    color: white;
+}
+
+#schedule-content {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.schedule-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #fff8ed;
+    border-left: 5px solid #e67e22;
+    text-align: left;
+    border-radius: 5px;
+}
+
+
+/* GALLERY */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.04);
+}
+
+
+/* VENUE */
+
+#venue {
+    background: #fff8ed;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    background: #f9f3e9;
+}
+
+#contact-form {
+    max-width: 550px;
+    margin: auto;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+#contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+#contact-form button {
+    background: #e67e22;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#contact-form button:hover {
+    background: #b85d12;
+}
+
+#form-message {
+    margin-top: 15px;
+    color: #287a3b;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #542b16;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #f5b335;
+    margin-bottom: 10px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .activity-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .history-container,
+    .venue-container {
+        flex-direction: column;
+    }
+
+    .history-container img,
+    .venue-container img {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .activity-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+}
